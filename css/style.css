@@ -1,0 +1,90 @@
+
+        .menubar{
+            display: flex;
+            justify-content: space-between;
+            background-color: black;
+            padding: 10px;
+        }
+        .menubar img{
+            height: 60px;
+        }
+        .menubar ul{
+            display: flex;
+        }
+        .menubar ul li{
+            padding: 10px 20px;
+            list-style: none;
+        }
+        .menubar ul li a{
+            text-decoration: none;
+            color: white;
+        }
+        .about{
+            display: flex;
+            padding: 60px 10px;
+            background-color: beige;
+        }
+        .about-image{
+            width: 50%;
+        }
+        .about-content{
+            width: 50%;
+        }
+        .about-image img{
+            display: block;
+            margin: auto;
+            height: 250px;
+            width: 250px;
+            border-radius: 50%;
+        }
+        .btn-primary{
+            padding: 10px 30px;
+            background-color: black;
+            color: white;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        section h2{
+            text-align: center;
+            text-decoration: underline;
+        }
+        .services{
+            display: flex;
+            justify-content: space-between;
+        }
+        .service{
+            width: 30%;
+            background-color: beige;
+            padding: 40px 20px;
+            border-radius: 10px;
+        }
+        .service img{
+            display: block;
+            margin: auto;
+            width: 80%;
+            border-radius: 10px;
+        }
+        .custom{
+            color: red;
+            font-size: 40px;
+        }
+        .contact{
+            display: flex;
+        }
+        .contact-left{
+            width: 50%;
+        }
+        .contact-right{
+            width: 50%;
+        }
+        .contact-left p{
+            font-size: 40px;
+        }
+        .form-control{
+            width: 50%;
+            padding: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
